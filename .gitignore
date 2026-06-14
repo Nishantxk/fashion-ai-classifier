@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+fashion_data/
+data/
+*.pth
+*.pt
+venv/
+.env
